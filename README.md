@@ -41,26 +41,26 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/stephenlclarke/sentinel"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/01.svg" alt="sentinel repository card"/></a>
+      <a href="https://github.com/stephenlclarke/dotfiles"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/01.svg" alt="dotfiles repository card"/></a>
     </td>
     <td width="50%">
-      <a href="https://github.com/stephenlclarke/geo-tracker"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/02.svg" alt="geo-tracker repository card"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/stephenlclarke/WWL"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/03.svg" alt="WWL repository card"/></a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/stephenlclarke/NetworkModes"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/04.svg" alt="NetworkModes repository card"/></a>
+      <a href="https://github.com/stephenlclarke/sentinel"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/02.svg" alt="sentinel repository card"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/stephenlclarke/book-reader"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/05.svg" alt="book-reader repository card"/></a>
+      <a href="https://github.com/stephenlclarke/geo-tracker"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/03.svg" alt="geo-tracker repository card"/></a>
     </td>
     <td width="50%">
-      <a href="https://github.com/stephenlclarke/container-compose"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/06.svg" alt="container-compose repository card"/></a>
+      <a href="https://github.com/stephenlclarke/WWL"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/04.svg" alt="WWL repository card"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/stephenlclarke/NetworkModes"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/05.svg" alt="NetworkModes repository card"/></a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/stephenlclarke/book-reader"><img width="100%" src="https://github.com/stephenlclarke/stephenlclarke/raw/refs/heads/main/profile/repository-cards/06.svg" alt="book-reader repository card"/></a>
     </td>
   </tr>
 </table>
