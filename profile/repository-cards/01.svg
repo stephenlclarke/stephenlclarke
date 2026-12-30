@@ -109,7 +109,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >geo-tracker</text>
+      >sentinel</text>
     </g>
       </g>
 
@@ -122,16 +122,11 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Trace Apple Mail delivery routes on macOS with TrackIt,</tspan><tspan dy="1.2em" x="25">MailKit and local IP geolocation.</tspan>
+      <tspan dy="1.2em" x="25">Passive Bluetooth LE and 2.4 GHz Wi-Fi repeat checks for the</tspan><tspan dy="1.2em" x="25">LilyGO T-Display S3 AMOLED Plus, with an LVGL simulator.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
-      <g transform="translate(0, 0)">
-    <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#F05138" />
-      <text data-testid="lang-name" class="gray" x="15">Swift</text>
-    </g>
-    </g>
+
     </g>
 
   <svg x="0" y="0"><g transform="translate(-3, 88)">
