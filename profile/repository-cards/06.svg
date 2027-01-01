@@ -109,7 +109,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >NetworkModes</text>
+      >geo-tracker</text>
     </g>
       </g>
 
@@ -122,7 +122,7 @@
 
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">A native macOS menu bar app with editable security profiles</tspan><tspan dy="1.2em" x="25">and exact Home restoration.</tspan>
+      <tspan dy="1.2em" x="25">Trace Apple Mail delivery routes on macOS with TrackIt,</tspan><tspan dy="1.2em" x="25">MailKit and local IP geolocation.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
